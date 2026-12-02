@@ -2,86 +2,86 @@
 
 Jumlah modul: **83**.
 
-- [aarch64.un](./aarch64.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka aarch64.un.
-- [abi.un](./abi.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka abi.un.
-- [android.un](./android.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka android.un.
-- [androidarm64.un](./androidarm64.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka androidarm64.un.
-- [antarmukabiner.un](./antarmukabiner.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka antarmukabiner.un.
-- [arm32.un](./arm32.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka arm32.un.
-- [arm64.un](./arm64.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka arm64.un.
-- [atomik.un](./atomik.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka atomik.un.
-- [berkas.un](./berkas.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka berkas.un.
-- [bluetooth.un](./bluetooth.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka bluetooth.un.
-- [elf.un](./elf.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka elf.un.
-- [fituratomik.un](./fituratomik.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka fituratomik.un.
-- [fiturcpu.un](./fiturcpu.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka fiturcpu.un.
-- [fiturkriptografi.un](./fiturkriptografi.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka fiturkriptografi.un.
-- [formatbiner.un](./formatbiner.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka formatbiner.un.
-- [freebsd.un](./freebsd.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka freebsd.un.
-- [instruksi.un](./instruksi.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka instruksi.un.
-- [izin.un](./izin.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka izin.un.
-- [jaringan.un](./jaringan.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka jaringan.un.
-- [kamera.un](./kamera.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka kamera.un.
-- [keamanan.un](./keamanan.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka keamanan.un.
-- [keamananperangkat.un](./keamananperangkat.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka keamananperangkat.un.
-- [kesesuaian.un](./kesesuaian.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka kesesuaian.un.
-- [layartampilan.un](./layartampilan.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka layartampilan.un.
-- [linux.un](./linux.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka linux.un.
-- [linuxarm64.un](./linuxarm64.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka linuxarm64.un.
-- [loongarch64.un](./loongarch64.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka loongarch64.un.
-- [macho.un](./macho.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka macho.un.
-- [macos.un](./macos.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka macos.un.
-- [memori.un](./memori.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka memori.un.
-- [mips64.un](./mips64.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka mips64.un.
-- [neon.un](./neon.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka neon.un.
-- [netbsd.un](./netbsd.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka netbsd.un.
-- [nfc.un](./nfc.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka nfc.un.
-- [objek.un](./objek.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka objek.un.
-- [openbsd.un](./openbsd.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka openbsd.un.
-- [opengl.un](./opengl.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka opengl.un.
-- [opengles.un](./opengles.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka opengles.un.
-- [panggilan.un](./panggilan.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka panggilan.un.
-- [panggilansistem.un](./panggilansistem.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka panggilansistem.un.
-- [pe.un](./pe.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka pe.un.
-- [pemasangan.un](./pemasangan.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka pemasangan.un.
-- [pembongkar.un](./pembongkar.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka pembongkar.un.
-- [pembongkaran.un](./pembongkaran.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka pembongkaran.un.
-- [pemuat.un](./pemuat.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka pemuat.un.
-- [pengaturdaya.un](./pengaturdaya.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka pengaturdaya.un.
-- [pengaturwaktu.un](./pengaturwaktu.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka pengaturwaktu.un.
-- [pengecualian.un](./pengecualian.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka pengecualian.un.
-- [pengelolasumberdaya.un](./pengelolasumberdaya.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka pengelolasumberdaya.un.
-- [pengolahgrafis.un](./pengolahgrafis.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka pengolahgrafis.un.
-- [penjajaran.un](./penjajaran.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka penjajaran.un.
-- [penyimpanan.un](./penyimpanan.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka penyimpanan.un.
-- [perakit.un](./perakit.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka perakit.un.
-- [perangkatbergerak.un](./perangkatbergerak.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka perangkatbergerak.un.
-- [powerpc64.un](./powerpc64.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka powerpc64.un.
-- [proses.un](./proses.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka proses.un.
-- [pustakaasli.un](./pustakaasli.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka pustakaasli.un.
-- [register.un](./register.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka register.un.
-- [relokasi.un](./relokasi.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka relokasi.un.
-- [riscv32.un](./riscv32.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka riscv32.un.
-- [riscv64.un](./riscv64.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka riscv64.un.
-- [s390x.un](./s390x.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka s390x.un.
-- [sensor.un](./sensor.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka sensor.un.
-- [sentuhan.un](./sentuhan.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka sentuhan.un.
-- [simbol.un](./simbol.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka simbol.un.
-- [simd.un](./simd.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka simd.un.
-- [singgahan.un](./singgahan.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka singgahan.un.
-- [suara.un](./suara.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka suara.un.
-- [susunanmemori.un](./susunanmemori.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka susunanmemori.un.
-- [sve.un](./sve.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka sve.un.
-- [tataregister.un](./tataregister.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka tataregister.un.
-- [tautan.un](./tautan.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka tautan.un.
-- [thumb.un](./thumb.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka thumb.un.
-- [urutanbytebesar.un](./urutanbytebesar.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka urutanbytebesar.un.
-- [urutanbytekecil.un](./urutanbytekecil.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka urutanbytekecil.un.
-- [usb.un](./usb.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka usb.un.
-- [virtualisasi.un](./virtualisasi.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka virtualisasi.un.
-- [vulkan.un](./vulkan.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka vulkan.un.
-- [wasm32.un](./wasm32.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka wasm32.un.
-- [wasm64.un](./wasm64.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka wasm64.un.
-- [windows.un](./windows.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka windows.un.
-- [x86.un](./x86.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka x86.un.
-- [x8664.un](./x8664.un.md) — Kemampuan platform untuk arsitektur, ABI, perangkat, atau antarmuka x8664.un.
+- [aarch64](./aarch64.md) — Modul platform untuk aarch64.
+- [abi](./abi.md) — Modul platform untuk abi.
+- [android](./android.md) — Modul platform untuk android.
+- [androidarm64](./androidarm64.md) — Modul platform untuk androidarm64.
+- [antarmukabiner](./antarmukabiner.md) — Modul platform untuk antarmukabiner.
+- [arm32](./arm32.md) — Modul platform untuk arm32.
+- [arm64](./arm64.md) — Modul platform untuk arm64.
+- [atomik](./atomik.md) — Modul platform untuk atomik.
+- [berkas](./berkas.md) — Operasi file.
+- [bluetooth](./bluetooth.md) — Modul platform untuk bluetooth.
+- [elf](./elf.md) — Modul platform untuk elf.
+- [fituratomik](./fituratomik.md) — Modul platform untuk fituratomik.
+- [fiturcpu](./fiturcpu.md) — Modul platform untuk fiturcpu.
+- [fiturkriptografi](./fiturkriptografi.md) — Modul platform untuk fiturkriptografi.
+- [formatbiner](./formatbiner.md) — Modul platform untuk formatbiner.
+- [freebsd](./freebsd.md) — Modul platform untuk freebsd.
+- [instruksi](./instruksi.md) — Modul platform untuk instruksi.
+- [izin](./izin.md) — Modul platform untuk izin.
+- [jaringan](./jaringan.md) — Modul platform untuk jaringan.
+- [kamera](./kamera.md) — Modul platform untuk kamera.
+- [keamanan](./keamanan.md) — Modul platform untuk keamanan.
+- [keamananperangkat](./keamananperangkat.md) — Modul platform untuk keamananperangkat.
+- [kesesuaian](./kesesuaian.md) — Modul platform untuk kesesuaian.
+- [layartampilan](./layartampilan.md) — Modul platform untuk layartampilan.
+- [linux](./linux.md) — Modul platform untuk linux.
+- [linuxarm64](./linuxarm64.md) — Modul platform untuk linuxarm64.
+- [loongarch64](./loongarch64.md) — Modul platform untuk loongarch64.
+- [macho](./macho.md) — Modul platform untuk macho.
+- [macos](./macos.md) — Modul platform untuk macos.
+- [memori](./memori.md) — Modul platform untuk memori.
+- [mips64](./mips64.md) — Modul platform untuk mips64.
+- [neon](./neon.md) — Modul platform untuk neon.
+- [netbsd](./netbsd.md) — Modul platform untuk netbsd.
+- [nfc](./nfc.md) — Modul platform untuk nfc.
+- [objek](./objek.md) — Modul platform untuk objek.
+- [openbsd](./openbsd.md) — Modul platform untuk openbsd.
+- [opengl](./opengl.md) — Modul platform untuk opengl.
+- [opengles](./opengles.md) — Modul platform untuk opengles.
+- [panggilan](./panggilan.md) — Modul platform untuk panggilan.
+- [panggilansistem](./panggilansistem.md) — Modul platform untuk panggilansistem.
+- [pe](./pe.md) — Modul platform untuk pe.
+- [pemasangan](./pemasangan.md) — Modul platform untuk pemasangan.
+- [pembongkar](./pembongkar.md) — Modul platform untuk pembongkar.
+- [pembongkaran](./pembongkaran.md) — Modul platform untuk pembongkaran.
+- [pemuat](./pemuat.md) — Modul platform untuk pemuat.
+- [pengaturdaya](./pengaturdaya.md) — Modul platform untuk pengaturdaya.
+- [pengaturwaktu](./pengaturwaktu.md) — Modul platform untuk pengaturwaktu.
+- [pengecualian](./pengecualian.md) — Modul platform untuk pengecualian.
+- [pengelolasumberdaya](./pengelolasumberdaya.md) — Modul platform untuk pengelolasumberdaya.
+- [pengolahgrafis](./pengolahgrafis.md) — Modul platform untuk pengolahgrafis.
+- [penjajaran](./penjajaran.md) — Modul platform untuk penjajaran.
+- [penyimpanan](./penyimpanan.md) — Modul platform untuk penyimpanan.
+- [perakit](./perakit.md) — Modul platform untuk perakit.
+- [perangkatbergerak](./perangkatbergerak.md) — Modul platform untuk perangkatbergerak.
+- [powerpc64](./powerpc64.md) — Modul platform untuk powerpc64.
+- [proses](./proses.md) — Modul platform untuk proses.
+- [pustakaasli](./pustakaasli.md) — Modul platform untuk pustakaasli.
+- [register](./register.md) — Modul platform untuk register.
+- [relokasi](./relokasi.md) — Modul platform untuk relokasi.
+- [riscv32](./riscv32.md) — Modul platform untuk riscv32.
+- [riscv64](./riscv64.md) — Modul platform untuk riscv64.
+- [s390x](./s390x.md) — Modul platform untuk s390x.
+- [sensor](./sensor.md) — Modul platform untuk sensor.
+- [sentuhan](./sentuhan.md) — Modul platform untuk sentuhan.
+- [simbol](./simbol.md) — Modul platform untuk simbol.
+- [simd](./simd.md) — Modul platform untuk simd.
+- [singgahan](./singgahan.md) — Modul platform untuk singgahan.
+- [suara](./suara.md) — Modul platform untuk suara.
+- [susunanmemori](./susunanmemori.md) — Modul platform untuk susunanmemori.
+- [sve](./sve.md) — Modul platform untuk sve.
+- [tataregister](./tataregister.md) — Modul platform untuk tataregister.
+- [tautan](./tautan.md) — Modul platform untuk tautan.
+- [thumb](./thumb.md) — Modul platform untuk thumb.
+- [urutanbytebesar](./urutanbytebesar.md) — Modul platform untuk urutanbytebesar.
+- [urutanbytekecil](./urutanbytekecil.md) — Modul platform untuk urutanbytekecil.
+- [usb](./usb.md) — Modul platform untuk usb.
+- [virtualisasi](./virtualisasi.md) — Modul platform untuk virtualisasi.
+- [vulkan](./vulkan.md) — Modul platform untuk vulkan.
+- [wasm32](./wasm32.md) — Modul platform untuk wasm32.
+- [wasm64](./wasm64.md) — Modul platform untuk wasm64.
+- [windows](./windows.md) — Modul platform untuk windows.
+- [x86](./x86.md) — Modul platform untuk x86.
+- [x8664](./x8664.md) — Modul platform untuk x8664.

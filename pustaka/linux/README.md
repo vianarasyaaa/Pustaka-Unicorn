@@ -2,135 +2,135 @@
 
 Jumlah modul: **132**.
 
-- [acak.un](./acak.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen acak.un.
-- [afinitasprosesor.un](./afinitasprosesor.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen afinitasprosesor.un.
-- [alamat.un](./alamat.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen alamat.un.
-- [alokasimemori.un](./alokasimemori.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen alokasimemori.un.
-- [antarmukajaringan.un](./antarmukajaringan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen antarmukajaringan.un.
-- [antreanmasukankeluaran.un](./antreanmasukankeluaran.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen antreanmasukankeluaran.un.
-- [arsitektur.un](./arsitektur.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen arsitektur.un.
-- [atributluas.un](./atributluas.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen atributluas.un.
-- [awalnyala.un](./awalnyala.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen awalnyala.un.
-- [awalram.un](./awalram.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen awalram.un.
-- [batasmemori.un](./batasmemori.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen batasmemori.un.
-- [baterai.un](./baterai.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen baterai.un.
-- [berkas.un](./berkas.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen berkas.un.
-- [berkasinti.un](./berkasinti.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen berkasinti.un.
-- [berkasmaya.un](./berkasmaya.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen berkasmaya.un.
-- [bus.un](./bus.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen bus.un.
-- [daya.un](./daya.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen daya.un.
-- [direktori.un](./direktori.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen direktori.un.
-- [elf.un](./elf.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen elf.un.
-- [ethernet.un](./ethernet.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen ethernet.un.
-- [gpio.un](./gpio.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen gpio.un.
-- [grupproses.un](./grupproses.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen grupproses.un.
-- [halaman.un](./halaman.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen halaman.un.
-- [halamanbesar.un](./halamanbesar.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen halamanbesar.un.
-- [interupsi.un](./interupsi.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen interupsi.un.
-- [inti.un](./inti.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen inti.un.
-- [ipc.un](./ipc.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen ipc.un.
-- [ipv4.un](./ipv4.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen ipv4.un.
-- [ipv6.un](./ipv6.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen ipv6.un.
-- [isolasi.un](./isolasi.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen isolasi.un.
-- [izinakses.un](./izinakses.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen izinakses.un.
-- [jaringan.un](./jaringan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen jaringan.un.
-- [kapabilitasproses.un](./kapabilitasproses.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen kapabilitasproses.un.
-- [keamanan.un](./keamanan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen keamanan.un.
-- [kebocoranmemori.un](./kebocoranmemori.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen kebocoranmemori.un.
-- [kelaspelaksanaan.un](./kelaspelaksanaan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen kelaspelaksanaan.un.
-- [keluaran.un](./keluaran.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen keluaran.un.
-- [kemampuan.un](./kemampuan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen kemampuan.un.
-- [kendalagrup.un](./kendalagrup.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen kendalagrup.un.
-- [kendalapekerjaan.un](./kendalapekerjaan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen kendalapekerjaan.un.
-- [kerangkakeamanan.un](./kerangkakeamanan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen kerangkakeamanan.un.
-- [kerusakan.un](./kerusakan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen kerusakan.un.
-- [keterhubungan.un](./keterhubungan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen keterhubungan.un.
-- [konsol.un](./konsol.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen konsol.un.
-- [konteks.un](./konteks.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen konteks.un.
-- [kuota.un](./kuota.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen kuota.un.
-- [layananawal.un](./layananawal.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen layananawal.un.
-- [layarbingkai.un](./layarbingkai.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen layarbingkai.un.
-- [layartampilan.un](./layartampilan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen layartampilan.un.
-- [masukan.un](./masukan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen masukan.un.
-- [masukankeluaran.un](./masukankeluaran.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen masukankeluaran.un.
-- [memori.un](./memori.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen memori.un.
-- [memoribersama.un](./memoribersama.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen memoribersama.un.
-- [memoribersamaantarproses.un](./memoribersamaantarproses.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen memoribersamaantarproses.un.
-- [memorifisik.un](./memorifisik.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen memorifisik.un.
-- [memoriterpetakan.un](./memoriterpetakan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen memoriterpetakan.un.
-- [memorivirtual.un](./memorivirtual.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen memorivirtual.un.
-- [modulinti.un](./modulinti.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen modulinti.un.
-- [namajaringan.un](./namajaringan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen namajaringan.un.
-- [nirkabel.un](./nirkabel.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen nirkabel.un.
-- [numa.un](./numa.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen numa.un.
-- [paket.un](./paket.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen paket.un.
-- [panggilanlangsung.un](./panggilanlangsung.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen panggilanlangsung.un.
-- [panggilansistem.un](./panggilansistem.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen panggilansistem.un.
-- [pci.un](./pci.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pci.un.
-- [pemantauanproses.un](./pemantauanproses.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pemantauanproses.un.
-- [pemantauperistiwa.un](./pemantauperistiwa.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pemantauperistiwa.un.
-- [pemasangan.un](./pemasangan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pemasangan.un.
-- [pembagianmemori.un](./pembagianmemori.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pembagianmemori.un.
-- [pembatasan.un](./pembatasan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pembatasan.un.
-- [pembebasanmemori.un](./pembebasanmemori.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pembebasanmemori.un.
-- [pemeriksaan.un](./pemeriksaan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pemeriksaan.un.
-- [pemeriksaanhak.un](./pemeriksaanhak.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pemeriksaanhak.un.
-- [pemetaanberkas.un](./pemetaanberkas.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pemetaanberkas.un.
-- [pemetaanmemori.un](./pemetaanmemori.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pemetaanmemori.un.
-- [pemuatanbiner.un](./pemuatanbiner.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pemuatanbiner.un.
-- [penelusur.un](./penelusur.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen penelusur.un.
-- [pengaitbiner.un](./pengaitbiner.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pengaitbiner.un.
-- [pengalokasihalaman.un](./pengalokasihalaman.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pengalokasihalaman.un.
-- [pengamataninti.un](./pengamataninti.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pengamataninti.un.
-- [pengamatjaringan.un](./pengamatjaringan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pengamatjaringan.un.
-- [pengaturwaktu.un](./pengaturwaktu.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pengaturwaktu.un.
-- [penggerak.un](./penggerak.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen penggerak.un.
-- [penghentianproses.un](./penghentianproses.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen penghentianproses.un.
-- [pengirimperistiwa.un](./pengirimperistiwa.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pengirimperistiwa.un.
-- [pengolahgrafis.un](./pengolahgrafis.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pengolahgrafis.un.
-- [pengunci.un](./pengunci.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pengunci.un.
-- [penguncian.un](./penguncian.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen penguncian.un.
-- [penguncianmemori.un](./penguncianmemori.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen penguncianmemori.un.
-- [penjadwal.un](./penjadwal.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen penjadwal.un.
-- [penyaringpanggilan.un](./penyaringpanggilan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen penyaringpanggilan.un.
-- [perangkat.un](./perangkat.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen perangkat.un.
-- [perangkatacak.un](./perangkatacak.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen perangkatacak.un.
-- [perangkatblok.un](./perangkatblok.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen perangkatblok.un.
-- [perangkatkarakter.un](./perangkatkarakter.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen perangkatkarakter.un.
-- [perangkatmanusia.un](./perangkatmanusia.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen perangkatmanusia.un.
-- [perangkatmaya.un](./perangkatmaya.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen perangkatmaya.un.
-- [peristiwamasukan.un](./peristiwamasukan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen peristiwamasukan.un.
-- [perlindunganhalaman.un](./perlindunganhalaman.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen perlindunganhalaman.un.
-- [perpindahankonteks.un](./perpindahankonteks.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen perpindahankonteks.un.
-- [pertukaranmemori.un](./pertukaranmemori.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pertukaranmemori.un.
-- [perutean.un](./perutean.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen perutean.un.
-- [pipa.un](./pipa.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pipa.un.
-- [pipabernama.un](./pipabernama.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pipabernama.un.
-- [pohonperangkat.un](./pohonperangkat.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen pohonperangkat.un.
-- [prioritas.un](./prioritas.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen prioritas.un.
-- [proses.un](./proses.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen proses.un.
-- [prosesor.un](./prosesor.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen prosesor.un.
-- [relokasibiner.un](./relokasibiner.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen relokasibiner.un.
-- [ruangalamat.un](./ruangalamat.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen ruangalamat.un.
-- [ruanginti.un](./ruanginti.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen ruanginti.un.
-- [ruangnama.un](./ruangnama.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen ruangnama.un.
-- [ruangpengguna.un](./ruangpengguna.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen ruangpengguna.un.
-- [ruangpenyimpanan.un](./ruangpenyimpanan.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen ruangpenyimpanan.un.
-- [semafor.un](./semafor.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen semafor.un.
-- [simpulberkas.un](./simpulberkas.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen simpulberkas.un.
-- [singgahanprosesor.un](./singgahanprosesor.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen singgahanprosesor.un.
-- [sinyal.un](./sinyal.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen sinyal.un.
-- [sinyalwaktu.un](./sinyalwaktu.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen sinyalwaktu.un.
-- [sistemberkas.un](./sistemberkas.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen sistemberkas.un.
-- [soket.un](./soket.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen soket.un.
-- [suara.un](./suara.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen suara.un.
-- [tabelhalaman.un](./tabelhalaman.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen tabelhalaman.un.
-- [tcp.un](./tcp.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen tcp.un.
-- [termal.un](./termal.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen termal.un.
-- [terminal.un](./terminal.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen terminal.un.
-- [terminalsemu.un](./terminalsemu.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen terminalsemu.un.
-- [titikmasuk.un](./titikmasuk.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen titikmasuk.un.
-- [udp.un](./udp.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen udp.un.
-- [usb.un](./usb.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen usb.un.
-- [versi.un](./versi.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen versi.un.
-- [waktu.un](./waktu.un.md) — Antarmuka sistem Linux tingkat rendah untuk komponen waktu.un.
+- [acak](./acak.md) — Modul linux untuk acak.
+- [afinitasprosesor](./afinitasprosesor.md) — Modul linux untuk afinitasprosesor.
+- [alamat](./alamat.md) — Modul linux untuk alamat.
+- [alokasimemori](./alokasimemori.md) — Modul linux untuk alokasimemori.
+- [antarmukajaringan](./antarmukajaringan.md) — Modul linux untuk antarmukajaringan.
+- [antreanmasukankeluaran](./antreanmasukankeluaran.md) — Modul linux untuk antreanmasukankeluaran.
+- [arsitektur](./arsitektur.md) — Modul linux untuk arsitektur.
+- [atributluas](./atributluas.md) — Modul linux untuk atributluas.
+- [awalnyala](./awalnyala.md) — Modul linux untuk awalnyala.
+- [awalram](./awalram.md) — Modul linux untuk awalram.
+- [batasmemori](./batasmemori.md) — Modul linux untuk batasmemori.
+- [baterai](./baterai.md) — Modul linux untuk baterai.
+- [berkas](./berkas.md) — Operasi file.
+- [berkasinti](./berkasinti.md) — Modul linux untuk berkasinti.
+- [berkasmaya](./berkasmaya.md) — Modul linux untuk berkasmaya.
+- [bus](./bus.md) — Modul linux untuk bus.
+- [daya](./daya.md) — Modul linux untuk daya.
+- [direktori](./direktori.md) — Modul linux untuk direktori.
+- [elf](./elf.md) — Modul linux untuk elf.
+- [ethernet](./ethernet.md) — Modul linux untuk ethernet.
+- [gpio](./gpio.md) — Modul linux untuk gpio.
+- [grupproses](./grupproses.md) — Modul linux untuk grupproses.
+- [halaman](./halaman.md) — Modul linux untuk halaman.
+- [halamanbesar](./halamanbesar.md) — Modul linux untuk halamanbesar.
+- [interupsi](./interupsi.md) — Modul linux untuk interupsi.
+- [inti](./inti.md) — Modul linux untuk inti.
+- [ipc](./ipc.md) — Modul linux untuk ipc.
+- [ipv4](./ipv4.md) — Modul linux untuk ipv4.
+- [ipv6](./ipv6.md) — Modul linux untuk ipv6.
+- [isolasi](./isolasi.md) — Modul linux untuk isolasi.
+- [izinakses](./izinakses.md) — Modul linux untuk izinakses.
+- [jaringan](./jaringan.md) — Modul linux untuk jaringan.
+- [kapabilitasproses](./kapabilitasproses.md) — Modul linux untuk kapabilitasproses.
+- [keamanan](./keamanan.md) — Modul linux untuk keamanan.
+- [kebocoranmemori](./kebocoranmemori.md) — Modul linux untuk kebocoranmemori.
+- [kelaspelaksanaan](./kelaspelaksanaan.md) — Modul linux untuk kelaspelaksanaan.
+- [keluaran](./keluaran.md) — Modul linux untuk keluaran.
+- [kemampuan](./kemampuan.md) — Modul linux untuk kemampuan.
+- [kendalagrup](./kendalagrup.md) — Modul linux untuk kendalagrup.
+- [kendalapekerjaan](./kendalapekerjaan.md) — Modul linux untuk kendalapekerjaan.
+- [kerangkakeamanan](./kerangkakeamanan.md) — Modul linux untuk kerangkakeamanan.
+- [kerusakan](./kerusakan.md) — Modul linux untuk kerusakan.
+- [keterhubungan](./keterhubungan.md) — Modul linux untuk keterhubungan.
+- [konsol](./konsol.md) — Modul linux untuk konsol.
+- [konteks](./konteks.md) — Modul linux untuk konteks.
+- [kuota](./kuota.md) — Modul linux untuk kuota.
+- [layananawal](./layananawal.md) — Modul linux untuk layananawal.
+- [layarbingkai](./layarbingkai.md) — Modul linux untuk layarbingkai.
+- [layartampilan](./layartampilan.md) — Modul linux untuk layartampilan.
+- [masukan](./masukan.md) — Modul linux untuk masukan.
+- [masukankeluaran](./masukankeluaran.md) — Modul linux untuk masukankeluaran.
+- [memori](./memori.md) — Modul linux untuk memori.
+- [memoribersama](./memoribersama.md) — Modul linux untuk memoribersama.
+- [memoribersamaantarproses](./memoribersamaantarproses.md) — Modul linux untuk memoribersamaantarproses.
+- [memorifisik](./memorifisik.md) — Modul linux untuk memorifisik.
+- [memoriterpetakan](./memoriterpetakan.md) — Modul linux untuk memoriterpetakan.
+- [memorivirtual](./memorivirtual.md) — Modul linux untuk memorivirtual.
+- [modulinti](./modulinti.md) — Modul linux untuk modulinti.
+- [namajaringan](./namajaringan.md) — Modul linux untuk namajaringan.
+- [nirkabel](./nirkabel.md) — Modul linux untuk nirkabel.
+- [numa](./numa.md) — Modul linux untuk numa.
+- [paket](./paket.md) — Modul linux untuk paket.
+- [panggilanlangsung](./panggilanlangsung.md) — Modul linux untuk panggilanlangsung.
+- [panggilansistem](./panggilansistem.md) — Modul linux untuk panggilansistem.
+- [pci](./pci.md) — Modul linux untuk pci.
+- [pemantauanproses](./pemantauanproses.md) — Modul linux untuk pemantauanproses.
+- [pemantauperistiwa](./pemantauperistiwa.md) — Modul linux untuk pemantauperistiwa.
+- [pemasangan](./pemasangan.md) — Modul linux untuk pemasangan.
+- [pembagianmemori](./pembagianmemori.md) — Modul linux untuk pembagianmemori.
+- [pembatasan](./pembatasan.md) — Modul linux untuk pembatasan.
+- [pembebasanmemori](./pembebasanmemori.md) — Modul linux untuk pembebasanmemori.
+- [pemeriksaan](./pemeriksaan.md) — Modul linux untuk pemeriksaan.
+- [pemeriksaanhak](./pemeriksaanhak.md) — Modul linux untuk pemeriksaanhak.
+- [pemetaanberkas](./pemetaanberkas.md) — Modul linux untuk pemetaanberkas.
+- [pemetaanmemori](./pemetaanmemori.md) — Modul linux untuk pemetaanmemori.
+- [pemuatanbiner](./pemuatanbiner.md) — Modul linux untuk pemuatanbiner.
+- [penelusur](./penelusur.md) — Modul linux untuk penelusur.
+- [pengaitbiner](./pengaitbiner.md) — Modul linux untuk pengaitbiner.
+- [pengalokasihalaman](./pengalokasihalaman.md) — Modul linux untuk pengalokasihalaman.
+- [pengamataninti](./pengamataninti.md) — Modul linux untuk pengamataninti.
+- [pengamatjaringan](./pengamatjaringan.md) — Modul linux untuk pengamatjaringan.
+- [pengaturwaktu](./pengaturwaktu.md) — Modul linux untuk pengaturwaktu.
+- [penggerak](./penggerak.md) — Modul linux untuk penggerak.
+- [penghentianproses](./penghentianproses.md) — Modul linux untuk penghentianproses.
+- [pengirimperistiwa](./pengirimperistiwa.md) — Modul linux untuk pengirimperistiwa.
+- [pengolahgrafis](./pengolahgrafis.md) — Modul linux untuk pengolahgrafis.
+- [pengunci](./pengunci.md) — Modul linux untuk pengunci.
+- [penguncian](./penguncian.md) — Modul linux untuk penguncian.
+- [penguncianmemori](./penguncianmemori.md) — Modul linux untuk penguncianmemori.
+- [penjadwal](./penjadwal.md) — Modul linux untuk penjadwal.
+- [penyaringpanggilan](./penyaringpanggilan.md) — Modul linux untuk penyaringpanggilan.
+- [perangkat](./perangkat.md) — Modul linux untuk perangkat.
+- [perangkatacak](./perangkatacak.md) — Modul linux untuk perangkatacak.
+- [perangkatblok](./perangkatblok.md) — Modul linux untuk perangkatblok.
+- [perangkatkarakter](./perangkatkarakter.md) — Modul linux untuk perangkatkarakter.
+- [perangkatmanusia](./perangkatmanusia.md) — Modul linux untuk perangkatmanusia.
+- [perangkatmaya](./perangkatmaya.md) — Modul linux untuk perangkatmaya.
+- [peristiwamasukan](./peristiwamasukan.md) — Modul linux untuk peristiwamasukan.
+- [perlindunganhalaman](./perlindunganhalaman.md) — Modul linux untuk perlindunganhalaman.
+- [perpindahankonteks](./perpindahankonteks.md) — Modul linux untuk perpindahankonteks.
+- [pertukaranmemori](./pertukaranmemori.md) — Modul linux untuk pertukaranmemori.
+- [perutean](./perutean.md) — Modul linux untuk perutean.
+- [pipa](./pipa.md) — Modul linux untuk pipa.
+- [pipabernama](./pipabernama.md) — Modul linux untuk pipabernama.
+- [pohonperangkat](./pohonperangkat.md) — Modul linux untuk pohonperangkat.
+- [prioritas](./prioritas.md) — Modul linux untuk prioritas.
+- [proses](./proses.md) — Modul linux untuk proses.
+- [prosesor](./prosesor.md) — Modul linux untuk prosesor.
+- [relokasibiner](./relokasibiner.md) — Modul linux untuk relokasibiner.
+- [ruangalamat](./ruangalamat.md) — Modul linux untuk ruangalamat.
+- [ruanginti](./ruanginti.md) — Modul linux untuk ruanginti.
+- [ruangnama](./ruangnama.md) — Modul linux untuk ruangnama.
+- [ruangpengguna](./ruangpengguna.md) — Modul linux untuk ruangpengguna.
+- [ruangpenyimpanan](./ruangpenyimpanan.md) — Modul linux untuk ruangpenyimpanan.
+- [semafor](./semafor.md) — Modul linux untuk semafor.
+- [simpulberkas](./simpulberkas.md) — Modul linux untuk simpulberkas.
+- [singgahanprosesor](./singgahanprosesor.md) — Modul linux untuk singgahanprosesor.
+- [sinyal](./sinyal.md) — Modul linux untuk sinyal.
+- [sinyalwaktu](./sinyalwaktu.md) — Modul linux untuk sinyalwaktu.
+- [sistemberkas](./sistemberkas.md) — Modul linux untuk sistemberkas.
+- [soket](./soket.md) — Modul linux untuk soket.
+- [suara](./suara.md) — Modul linux untuk suara.
+- [tabelhalaman](./tabelhalaman.md) — Modul linux untuk tabelhalaman.
+- [tcp](./tcp.md) — Modul linux untuk tcp.
+- [termal](./termal.md) — Modul linux untuk termal.
+- [terminal](./terminal.md) — Modul linux untuk terminal.
+- [terminalsemu](./terminalsemu.md) — Modul linux untuk terminalsemu.
+- [titikmasuk](./titikmasuk.md) — Modul linux untuk titikmasuk.
+- [udp](./udp.md) — Modul linux untuk udp.
+- [usb](./usb.md) — Modul linux untuk usb.
+- [versi](./versi.md) — Modul linux untuk versi.
+- [waktu](./waktu.md) — Waktu sistem dan jeda.
