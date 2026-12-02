@@ -2,8 +2,6 @@
 
 **Dokumentasi pustaka bahasa pemrograman VieUnicorn.**
 
-Repository ini **Markdown saja**: penjelasan, tutorial, indeks modul, dan cuplikan kode. Tidak ada source compiler, implementasi pustaka, binary, atau file runtime.
-
 > Modul yang tercatat pada source compiler: **438 modul** — 223 standar, 83 platform, 132 Linux.
 
 ## Mulai
