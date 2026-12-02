@@ -1,0 +1,18 @@
+# Kumpulan contoh
+
+- [01 — Halo Dunia](contoh/01-halo-dunia.md)
+- [02 — Tulis angka](contoh/02-tulis-angka.md)
+- [03 — Membaca angka](contoh/03-baca-angka.md)
+- [04 — Variabel](contoh/04-variabel.md)
+- [05 — Percabangan](contoh/05-percabangan.md)
+- [06 — Perulangan](contoh/06-perulangan.md)
+- [07 — Fungsi](contoh/07-fungsi.md)
+- [08 — Matematika](contoh/08-matematika.md)
+- [09 — Aritmetika](contoh/09-aritmetika.md)
+- [10 — Teks](contoh/10-teks.md)
+- [11 — Geometri](contoh/11-geometri.md)
+- [12 — Trigonometri](contoh/12-trigonometri.md)
+- [13 — JSON](contoh/13-json.md)
+- [14 — Berkas](contoh/14-berkas.md)
+- [15 — Waktu](contoh/15-waktu.md)
+- [16 — Terminal](contoh/16-terminal.md)
